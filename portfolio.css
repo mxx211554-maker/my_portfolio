@@ -1,0 +1,27 @@
+body{
+    background-image:url(https://img.freepik.com/premium-photo/grey-watercolour-texture-background-abstract-art-paint-gradient-design_41691-6733.jpg) ;
+    background-repeat: no-repeat;
+    width: 1000px;
+    height: 800px;
+    background-size: cover;
+    justify-content: space-around;
+    color: rgb(0, 0, 0);
+    font-size: 24px;
+
+}
+
+#image_me{
+    position: absolute;
+    top: 245px;
+    left: 1025px;
+    height: 400px;
+    width: 400px;
+    border-radius: 55%;
+}
+
+h1{
+    width: 175%;
+}
+
+
+
